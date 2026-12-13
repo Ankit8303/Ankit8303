@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Ankit Chauhan
 
-### SDE Intern @ ITJOBXS | Full Stack Developer | Problem Solver
+### SDE Intern @ ITJOBXS | Full Stack | Problem Solver
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;MERN+Stack+Developer;SDE+Intern+at+ITJOBXS" alt="Typing SVG" />
