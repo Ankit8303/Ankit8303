@@ -6,10 +6,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;MERN+Stack+Developer;SDE+Intern+at+ITJOBXS" alt="Typing SVG" />
 </p>
 
-I am a Full Stack Developer with experience building web applications using the **MERN Stack**. I have completed my **Master of Computer Applications (MCA)** and currently work as an **SDE Intern at ITJOBXS**.
-
-I enjoy building practical applications, developing REST APIs, working with authentication and authorization, and solving Data Structures and Algorithms problems.
-
 ---
 
 ## 👨‍💻 About Me
