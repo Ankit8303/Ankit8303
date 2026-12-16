@@ -14,13 +14,13 @@ I enjoy building practical applications, developing REST APIs, working with auth
 
 ## 👨‍💻 About Me
 
-- 💼 Software Engineer Intern at **ITJOBXS**
-- 🎓 MCA (Computer Science & Engineering), **8.02 CGPA** — Lovely Professional University, Phagwara, Punjab
-- 💻 Full Stack Developer focused on **MERN Stack and Backend Engineering**
-- 🧩 Solved **500+ LeetCode**, **150+ GeeksforGeeks**, and **200+ HackerRank** problems
-- 🏆 Achieved a **1500+ LeetCode contest rating**
-- 🔐 Experienced in **JWT Authentication, RBAC, API security, and REST API development**
-- 🤖 Exploring **AI/LLM applications, RAG, and agentic workflows**
+I am driven by a strong interest in software engineering, problem-solving, and designing technology-driven solutions to complex challenges.
+
+I value clean architecture, maintainable code, engineering best practices, and informed technical decision-making. My approach focuses on understanding problems at their core, evaluating trade-offs, and developing solutions that prioritize scalability, reliability, performance, and long-term maintainability.
+
+I am committed to continuous professional development, exploring emerging technologies, and strengthening my understanding of modern software architecture and engineering practices.
+
+My objective is to contribute to impactful engineering initiatives, collaborate with high-performing teams, and build robust software systems that deliver measurable value.
 
 ---
 
