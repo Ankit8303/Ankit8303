@@ -8,13 +8,21 @@
 
 ## 👨‍💻 About Me
 
-I am driven by a strong interest in software engineering, problem-solving, and designing technology-driven solutions to complex challenges.
+<p>
+  Passionate about <strong>software development</strong>, problem-solving, and building solutions that address real-world challenges.
+</p>
 
-I value clean architecture, maintainable code, engineering best practices, and informed technical decision-making. My approach focuses on understanding problems at their core, evaluating trade-offs, and developing solutions that prioritize scalability, reliability, performance, and long-term maintainability.
+<p>
+  I enjoy exploring new technologies, developing practical applications, and finding effective ways to solve technical problems.
+</p>
 
-I am committed to continuous professional development, exploring emerging technologies, and strengthening my understanding of modern software architecture and engineering practices.
+<p>
+  I value <strong>clean code</strong>, continuous learning, collaboration, and a commitment to delivering quality software.
+</p>
 
-My objective is to contribute to impactful engineering initiatives, collaborate with high-performing teams, and build robust software systems that deliver measurable value.
+<p>
+  Always eager to take on new challenges, expand my technical knowledge, and grow as a Software Engineer. 🚀
+</p>
 
 ---
 
