@@ -6,8 +6,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;MERN+Stack+Developer;SDE+Intern+at+ITJOBXS" alt="Typing SVG" />
 </p>
 
----
-
 ## 👨‍💻 About Me
 
 I am driven by a strong interest in software engineering, problem-solving, and designing technology-driven solutions to complex challenges.
