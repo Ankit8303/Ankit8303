@@ -91,14 +91,16 @@ I enjoy building practical applications, developing REST APIs, working with auth
 ## 🤝 Connect With Me
 
 <p align="center">
-
-<a href="https://www.linkedin.com/in/ankit-chauhan-109021431/">
-  <img src="https://img.shields.io/badge/LinkedIn-Ankit_Chauhan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-
-<a href="https://github.com/Ankit8303">
-  <img src="https://img.shields.io/badge/GitHub-Ankit8303-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-
+  <a href="mailto:ankitc9451@gmail.com">
+    <img src="https://img.shields.io/badge/Email-ankitc9451%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://wa.me/918303430234">
+    <img src="https://img.shields.io/badge/WhatsApp-%2B91%208303430234-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  </a>
+  <a href="https://www.linkedin.com/in/ankit-chauhan-109021431/">
+    <img src="https://img.shields.io/badge/LinkedIn-Ankit_Chauhan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/Ankit8303">
+    <img src="https://img.shields.io/badge/GitHub-Ankit8303-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
 </p>
-
