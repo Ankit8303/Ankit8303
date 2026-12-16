@@ -53,20 +53,61 @@ My objective is to contribute to impactful engineering initiatives, collaborate 
 
 ## 🛠️ Technical Skills
 
-**Programming Languages:** Java • JavaScript • Python • SQL • TypeScript
+### 💻 Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=java,js,ts,python,mysql&perline=5" alt="Java, JavaScript, TypeScript, Python and SQL" />
+</p>
 
-**Frontend:** HTML • CSS • React.js • Next.js • Tailwind CSS
+### 🎨 Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&perline=5" alt="HTML, CSS, React, Next.js and Tailwind CSS" />
+</p>
 
-**Backend & APIs:** Node.js • Express.js • FastAPI • REST APIs • Authentication • Error Handling
+### ⚙️ Backend & APIs
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&perline=5" alt="Node.js, Express and FastAPI" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/REST%20APIs-005571?style=flat-square" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/Authentication-2F6F9F?style=flat-square" alt="Authentication" />
+  <img src="https://img.shields.io/badge/Error%20Handling-555555?style=flat-square" alt="Error Handling" />
+</p>
 
-**AI & Retrieval:** LangChain • LangGraph • Gemini • Groq • MCP • ChromaDB • Pinecone
+### 🤖 AI & Retrieval
+<p>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangGraph-2B6CB0?style=flat-square" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" alt="Groq" />
+  <img src="https://img.shields.io/badge/MCP-555555?style=flat-square" alt="MCP" />
+  <img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=flat-square" alt="ChromaDB" />
+  <img src="https://img.shields.io/badge/Pinecone-00695C?style=flat-square" alt="Pinecone" />
+</p>
 
-**Engineering Practices:** SDLC • Debugging • Code Review • Unit Testing • Integration Testing • CI/CD • Performance Optimization
+### 🗄️ Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,redis,supabase&perline=5" alt="MySQL, MongoDB, PostgreSQL, Redis and Supabase" />
+</p>
 
-**Tools:** Docker • Git • GitHub • GitHub Actions • VS Code • Cursor • GitHub Copilot
+### 🧰 Tools & Developer Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,vscode&perline=5" alt="Docker, Git, GitHub, GitHub Actions and VS Code" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square" alt="Cursor" />
+  <img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
+</p>
 
-**Databases:** MySQL • MongoDB • PostgreSQL • Redis • Supabase
-
+### 🏗️ Engineering Practices
+<p>
+  <img src="https://img.shields.io/badge/SDLC-315C8C?style=flat-square" alt="SDLC" />
+  <img src="https://img.shields.io/badge/Debugging-555555?style=flat-square" alt="Debugging" />
+  <img src="https://img.shields.io/badge/Code%20Review-6A5ACD?style=flat-square" alt="Code Review" />
+  <img src="https://img.shields.io/badge/Unit%20Testing-2E8B57?style=flat-square" alt="Unit Testing" />
+  <img src="https://img.shields.io/badge/Integration%20Testing-2E8B57?style=flat-square" alt="Integration Testing" />
+  <img src="https://img.shields.io/badge/CI%2FCD-1F6FEB?style=flat-square" alt="CI/CD" />
+  <img src="https://img.shields.io/badge/Performance%20Optimization-8A5A00?style=flat-square" alt="Performance Optimization" />
+</p>
 
 ---
 
