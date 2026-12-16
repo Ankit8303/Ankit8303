@@ -25,15 +25,19 @@ I enjoy building practical applications, developing REST APIs, working with auth
 
 ## 💼 Internship Experience
 
-### 🏢 SDE Intern — ITJOBXS
+### 🏢 Software Engineer Intern — [ITJOBXS](https://itjobxs.com/)
+**August 2026 – Present** · Remote
 
-* Worked on **2 client-facing MERN Stack applications**
-* Built **REST APIs and end-to-end CRUD functionality**
-* Worked on **E-Commerce and Student Management applications**
-* Implemented **JWT Authentication and protected routes**
-* Implemented **Role-Based Access Control (Admin/User)**
-* Integrated **Google reCAPTCHA with server-side verification**
-* Added server-side validation and email-domain filtering to reduce suspicious registrations
+- Engineered PHP and MySQL-based anti-spam mechanisms using **100+ trusted email domains** and **O(1) average-time hash lookups** to prevent fraudulent registrations.
+- Integrated **Google reCAPTCHA** into registration workflows, strengthening bot detection and reducing automated spam submissions.
+- Implemented server-side email validation to prevent suspicious registrations and reduce unnecessary database entries.
+- Developed a responsive **Interview Experiences platform** using HTML, CSS, JavaScript, and Bootstrap for company-specific interview content.
+- Built an end-to-end **MERN E-Commerce application**, developing **12+ REST APIs** for product management, orders, and authentication.
+- Developed a **Student Management System** with **10+ CRUD API endpoints** for student, course, and academic record management.
+- Implemented **JWT authentication and Role-Based Access Control (RBAC)** to secure admin/user routes and enforce role-based permissions.
+- Strengthened backend security using **bcrypt password hashing, MongoDB schemas, and authentication middleware**.
+
+**Tech Stack:** JavaScript, PHP, HTML5, CSS3, Bootstrap, React.js, Node.js, Express.js, MongoDB, MySQL, REST APIs, JWT, bcrypt, Google reCAPTCHA, Git, GitHub.
 
 ---
 
