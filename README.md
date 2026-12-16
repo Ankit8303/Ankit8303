@@ -14,14 +14,30 @@ I enjoy building practical applications, developing REST APIs, working with auth
 
 ## 👨‍💻 About Me
 
-* 💼 SDE Intern at **ITJOBXS**
-* 🎓 Master of Computer Applications (**MCA**)
-* 💻 Full Stack Developer focused on the **MERN Stack**
-* 🧩 Solved **500+ problems** on LeetCode and GeeksforGeeks
-* 🔐 Experience with **JWT Authentication and Role-Based Access Control**
-* 🚀 Interested in **Backend Development and Software Engineering**
+- 💼 Software Engineer Intern at **ITJOBXS**
+- 🎓 MCA (Computer Science & Engineering), **8.02 CGPA** — Lovely Professional University, Phagwara, Punjab
+- 💻 Full Stack Developer focused on **MERN Stack and Backend Engineering**
+- 🧩 Solved **500+ LeetCode**, **150+ GeeksforGeeks**, and **200+ HackerRank** problems
+- 🏆 Achieved a **1500+ LeetCode contest rating**
+- 🔐 Experienced in **JWT Authentication, RBAC, API security, and REST API development**
+- 🤖 Exploring **AI/LLM applications, RAG, and agentic workflows**
 
 ---
+
+## 🎓 Education
+
+**Master of Computer Applications (MCA) – Computer Science & Engineering**  
+**Lovely Professional University**, Phagwara, Punjab  
+**2024 – 2026** · **8.02 CGPA**
+
+---
+
+## 🏆 Achievements
+
+- Completed **500+ coding challenges** on [LeetCode](https://leetcode.com/u/ankit6686/).
+- Solved **150+ coding problems** on [GeeksforGeeks](https://www.geeksforgeeks.org/profile/ankitc9451).
+- Completed **200+ programming challenges** on [HackerRank](https://www.hackerrank.com/profile/ankitc9451).
+- Achieved a **1500+ LeetCode contest rating** — [Profile](https://leetcode.com/u/ankit6686/).
 
 ## 💼 Internship Experience
 
@@ -41,21 +57,22 @@ I enjoy building practical applications, developing REST APIs, working with auth
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,mysql,git,github,postman,docker&perline=6" alt="Tech Stack" />
-</p>
+**Programming Languages:** Java • JavaScript • Python • SQL • TypeScript
 
-**Frontend:** HTML • CSS • JavaScript • React.js
+**Frontend:** HTML • CSS • React.js • Next.js • Tailwind CSS
 
-**Backend:** Node.js • Express.js • REST APIs
+**Backend & APIs:** Node.js • Express.js • FastAPI • REST APIs • Authentication • Error Handling
 
-**Database:** MongoDB • MySQL
+**AI & Retrieval:** LangChain • LangGraph • Gemini • Groq • MCP • ChromaDB • Pinecone
 
-**Tools:** Git • GitHub • Postman • npm • Docker
+**Engineering Practices:** SDLC • Debugging • Code Review • Unit Testing • Integration Testing • CI/CD • Performance Optimization
 
-**Concepts:** JWT Authentication • RBAC • CRUD • REST APIs
+**Tools:** Docker • Git • GitHub • GitHub Actions • VS Code • Cursor • GitHub Copilot
+
+**Databases:** MySQL • MongoDB • PostgreSQL • Redis • Supabase
+
 
 ---
 
